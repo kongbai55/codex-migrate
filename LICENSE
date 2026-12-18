@@ -1,0 +1,107 @@
+Codex Migrate 非商业许可协议 1.0
+Codex Migrate Noncommercial License 1.0
+
+本许可适用于随附的 Codex Migrate 程序、文档、脚本、测试及图形资源（合称“本软件”）。
+权利人保留未在本许可中明确授予的权利。本许可不改变单独标明许可的第三方材料的条款，
+也不限制法律规定无需取得许可即可实施的行为。
+
+1. 非商业使用
+
+在遵守以下条件的前提下，权利人授予你全球范围、非独占、免许可费的权利，
+允许你仅为非商业目的运行、复制、研究、修改本软件及免费分发原版或修改版。
+非商业用途包括个人非营利使用、非商业教学、非商业科研和社区协作。
+
+2. 禁止商业使用
+
+本许可不授予任何商业使用权。商业使用指以直接或间接获取商业利益、经营优势、
+报酬或其他经济对价为目的使用本软件或其修改版。无论是否单独收费，均包括以下情形：
+
+- 出售、出租或有偿授权软件或其修改版。
+- 提供收费的迁移、部署、托管、技术支持或在线服务。
+- 将本软件集成、捆绑或用于交付商业产品或服务。
+- 在营利性组织内部用于日常经营、生产或商业研发。
+
+是否属于商业使用取决于实际目的。个人、学校或非营利组织开展的商业活动同样受限。
+另行取得相关权利人的书面商业授权后，方可在该授权范围内商用。
+
+3. 分发与源码
+
+分发原版或修改版时，必须免费向每位接收者同时提供本许可全文和所分发版本的
+完整对应源码。可随附源码，也可提供接收者可直接免费下载的确切版本链接。
+源码须包含适于修改的原始文件和构建该版本所需的项目脚本。
+保留版权和许可声明，清楚标明修改内容及日期。修改版必须适用本许可的相同条款，
+不得对接收者行使本许可授予的权利附加限制。只在内部作非商业修改而未分发时，
+无需向公众发布源码。
+
+4. 用户资料
+
+本许可不因使用本软件而对用户迁移的项目、聊天、图片、数据或独立作品主张权利。
+这些资料仍适用其各自的权利和许可。使用本软件的行为仍须遵守第 2 条。
+
+5. 终止与免责声明
+
+违反本许可时，授予违规者的权利自动终止。在适用法律允许的最大范围内，
+本软件按现状提供，不提供任何明示或默示担保，权利人及贡献者对因使用本软件
+产生的损失不承担责任。请在迁移前独立备份数据。
+
+中英文文本如有不一致，以中文为准。
+
+---
+
+This license covers the accompanying Codex Migrate code, documentation, scripts,
+tests and artwork (the Software). The rights holders reserve all rights not
+expressly granted. Separate terms for identified third-party materials and
+activities permitted by law without a license remain unaffected.
+
+1. Noncommercial use
+
+Subject to these terms, the rights holders grant you a worldwide, nonexclusive,
+royalty-free license to run, copy, study, modify and distribute the Software and
+modified versions free of charge solely for noncommercial purposes. Examples
+include noncommercial personal use, teaching, research and community collaboration.
+
+2. No commercial use
+
+Commercial use is prohibited. Commercial use means using the Software or a
+modified version for direct or indirect commercial benefit, business advantage,
+compensation or other economic consideration. This includes the following,
+whether or not a separate fee is charged for the Software.
+
+- Selling, renting or licensing the Software or a modified version for a fee.
+- Providing paid migration, deployment, hosting, support or online services.
+- Integrating or bundling the Software into commercial products or services,
+  or using it to deliver them.
+- Using the Software internally for a for-profit organization's business
+  operations, production or commercial research and development.
+
+Actual purpose governs. Commercial activities by individuals, educational
+institutions and nonprofits are also restricted. Commercial use requires
+separate written permission from the relevant rights holders and is limited
+to the scope of that permission.
+
+3. Distribution and source
+
+When distributing the original or a modified version, provide each recipient
+with this full license and the complete corresponding source for that version
+at the same time, free of charge. Include the source or provide a direct free
+download link to the exact source version. Include the preferred form for
+modification and the project scripts needed to build that version. Preserve
+copyright and license notices and clearly identify changes and their dates.
+Apply these same license terms to modified versions without further restricting
+the rights granted here. Private noncommercial modifications that are not
+distributed need not be published.
+
+4. User materials
+
+This license claims no rights in user projects, chats, images, data or independent
+works merely because the Software processes them. Their own rights and licenses
+continue to apply. Use of the Software remains subject to section 2.
+
+5. Termination and disclaimer
+
+Your rights terminate automatically upon breach. To the maximum extent permitted
+by applicable law, the Software is provided as is, without express or implied
+warranties. Rights holders and contributors accept no liability for losses
+arising from use of the Software. Make independent backups before migrating.
+
+The Chinese text prevails if the two versions differ.

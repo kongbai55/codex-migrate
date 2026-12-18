@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="246" viewBox="0 0 1200 246" role="img" aria-labelledby="title desc">
+  <title id="title">Codex Migrate</title>
+  <desc id="desc">Transfer a project folder and its conversations between a workstation and a server.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#121b2c"/><stop offset="1" stop-color="#103137"/></linearGradient>
+    <linearGradient id="page" x2=".5" y2="1"><stop stop-color="#96f8d6"/><stop offset="1" stop-color="#3ab497"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle r="1.4" cx="11" cy="11" fill="#88ceb7" opacity=".23"/></pattern>
+  </defs>
+  <rect width="1200" height="246" rx="18" fill="url(#bg)"/>
+  <rect x="633" y="12" width="550" height="220" fill="url(#dots)"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="57" y="125" fill="#f4fcff" font-size="74" font-weight="700" letter-spacing="-3">Codex <tspan fill="#8cf5d1">Migrate</tspan></text>
+    <text x="61" y="175" fill="#c9dbe7" font-size="22" font-weight="500" letter-spacing="3">DESKTOP   /   CLI   /   SSH</text>
+  </g>
+  <g stroke-linecap="round" stroke-linejoin="round">
+    <path d="M753 124H1050" stroke="#80efd0" stroke-width="3" stroke-dasharray="4 12"/>
+    <g transform="translate(684 68)">
+      <rect width="144" height="98" rx="12" fill="#162d41" stroke="#acccdf" stroke-width="4"/>
+      <path d="M-10 111H154" stroke="#acccdf" stroke-width="6"/>
+      <path d="M38 29L59 49 38 69M75 69H104" fill="none" stroke="#8cf5d1" stroke-width="6"/>
+    </g>
+    <g transform="translate(1003 67)" stroke="#acccdf" stroke-width="4" fill="#162d41">
+      <rect width="122" height="48" rx="10"/><rect y="64" width="122" height="48" rx="10"/>
+      <path d="M22 24H56M22 88H56"/>
+      <g fill="#8cf5d1" stroke="none"><circle cx="99" cy="24" r="5"/><circle cx="99" cy="88" r="5"/></g>
+    </g>
+    <g transform="translate(870 81)">
+      <path d="M0 15Q0 8 7 8H32L42 18H81Q88 18 88 25V72Q88 78 82 78H7Q0 78 0 71Z" fill="#258873" stroke="#74d8bd" stroke-width="2"/>
+      <path d="M15 30V11Q15 6 21 6H66Q72 6 72 11V30" fill="#e9fcf4"/>
+      <rect y="28" width="89" height="51" rx="6" fill="url(#page)"/>
+      <path d="M30 54H59M49 44L59 54 49 64" fill="none" stroke="#124f4a" stroke-width="4"/>
+    </g>
+  </g>
+</svg>

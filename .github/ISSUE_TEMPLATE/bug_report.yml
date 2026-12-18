@@ -1,0 +1,49 @@
+name: 故障报告 / Bug report
+description: 预检、导入、续聊、SSH 或图片恢复异常
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        请使用合成数据。不要附聊天正文、完整日志、数据库、真实主机名、账号、UUID、密钥或迁移 ZIP。
+        For sensitive security reports, see SECURITY.md. Never upload a live profile.
+  - type: input
+    id: environment
+    attributes:
+      label: 版本与平台 / Environment
+      placeholder: "v5.4.0 · Python 3.12 · Windows → Linux · GUI"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: 操作类型 / Workflow
+      options:
+        - 桌面项目 / Desktop
+        - Codex CLI
+        - SSH 迁移 / SSH transfer
+        - 图片修复 / Image repair
+        - 其他 / Other
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: 最小复现步骤 / Steps to reproduce
+      description: 包括预检结果、操作阶段及是否已经续聊。请用示例路径和主机名。
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 预期与实际结果 / Expected and actual results
+      description: 仅提供脱敏的报错摘要。
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 隐私检查 / Privacy
+      options:
+        - label: 我已删除个人信息和敏感数据。 / I removed private data.
+          required: true
